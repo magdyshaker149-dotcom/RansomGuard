@@ -1,0 +1,39 @@
+# Build and Compilation Artifacts
+bin/
+obj/
+out/
+build/
+*.exe
+*.dll
+*.pdb
+
+# Visual Studio & IDEs
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+env/
+ENV/
+
+# Local State Files (Zero-Mock dynamic files)
+endpoints_state.json
+incidents_state.json
+
+# OS Generated
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.bak
+*.tmp
